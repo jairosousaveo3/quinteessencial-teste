@@ -1,0 +1,2 @@
+ALTER TABLE public.ambassador_sales DROP CONSTRAINT IF EXISTS ambassador_sales_status_check;
+ALTER TABLE public.ambassador_sales ADD CONSTRAINT ambassador_sales_status_check CHECK (sale_status IN ('pending', 'confirmed', 'paid', 'cancelled'));

@@ -1,0 +1,3 @@
+# O project ref não é fixado no código.
+# Defina-o pelo ambiente ao usar a CLI do Supabase, por exemplo:
+#   supabase link --project-ref "$SUPABASE_PROJECT_ID"

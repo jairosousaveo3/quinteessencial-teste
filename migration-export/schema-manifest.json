@@ -1,0 +1,36 @@
+{
+  "generated_at_utc": "2026-08-26T19:38:17Z",
+  "source": "live Lovable Cloud database (read-only snapshot)",
+  "public_tables": 35,
+  "enums": 6,
+  "functions": 13,
+  "triggers_public": 12,
+  "triggers_auth_hook": 1,
+  "policies_public": 79,
+  "indexes_total": 54,
+  "indexes_non_constraint": 6,
+  "foreign_keys": 38,
+  "primary_keys": 35,
+  "unique_constraints": 13,
+  "check_constraints": 9,
+  "rls_enabled_tables": 35,
+  "grants_rows": 104,
+  "function_grants_rows": 30,
+  "buckets_total": 5,
+  "buckets_application": [
+    "avatars",
+    "content",
+    "module-covers",
+    "platform-branding"
+  ],
+  "storage_policies_total": 21,
+  "storage_policies_exported": 21,
+  "excluded": [
+    "public table data",
+    "auth.users and auth internals",
+    "password hashes",
+    "storage internal tables",
+    "storage objects (binaries)",
+    "Supabase-managed schemas"
+  ]
+}

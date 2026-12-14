@@ -1,0 +1,4 @@
+ALTER TABLE public.directory_profiles
+  ADD COLUMN IF NOT EXISTS linkedin text NOT NULL DEFAULT '',
+  ADD COLUMN IF NOT EXISTS tiktok text NOT NULL DEFAULT '',
+  ADD COLUMN IF NOT EXISTS facebook text NOT NULL DEFAULT '';

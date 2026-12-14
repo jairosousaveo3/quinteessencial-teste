@@ -1,0 +1,2 @@
+ALTER TABLE public.banners ADD COLUMN IF NOT EXISTS placement text NOT NULL DEFAULT 'home' CHECK (placement IN ('home','module'));
+CREATE INDEX IF NOT EXISTS banners_placement_active_idx ON public.banners(placement, active, position);

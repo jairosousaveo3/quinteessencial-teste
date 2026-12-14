@@ -1,0 +1,1 @@
+GRANT SELECT, INSERT, UPDATE, DELETE ON public.content_attachments TO authenticated; GRANT ALL ON public.content_attachments TO service_role;

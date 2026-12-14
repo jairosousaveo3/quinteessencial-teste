@@ -1,0 +1,1 @@
+ALTER TABLE public.ambassador_sales ADD COLUMN IF NOT EXISTS product_id UUID REFERENCES public.promotable_products(id) ON DELETE CASCADE;

@@ -1,0 +1,1 @@
+ALTER TABLE public.directory_profiles ADD COLUMN IF NOT EXISTS video_url text NOT NULL DEFAULT '';

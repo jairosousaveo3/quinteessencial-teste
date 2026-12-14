@@ -1,0 +1,29 @@
+# Dependências
+node_modules/
+
+# Build
+.output/
+.dist/
+dist/
+.vinxi/
+.nitro/
+.tanstack/
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Arquivos temporários
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Supabase
+supabase/.temp/
